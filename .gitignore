@@ -1,0 +1,27 @@
+# === SECRETS — never commit ===
+vt_key.txt
+anthropic_key.txt
+*.key
+.env
+
+# === generated / cached (downloaded at runtime) ===
+_feed_*.txt
+_sms_dataset.tsv
+
+# === node / presentation build artifacts ===
+node_modules/
+presentation/render/
+presentation/render2/
+presentation/*.pdf
+
+# === python ===
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# === misc ===
+*.png
+.DS_Store
